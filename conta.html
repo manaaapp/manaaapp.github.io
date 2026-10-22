@@ -182,7 +182,8 @@
     <button class="btn" id="btn-send" onclick="sendOtpEmail()">Receber código por email</button>
     <!-- 08/09/2026: o mesmo código pode chegar pelo WhatsApp (rota manaa-conta-otp, já existente e limitada por IP).
          A pessoa recebe o código na conversa do Manaã e digita aqui. -->
-    <a class="action-link subtle" id="lnk-wa-otp" onclick="mostrarOtpWA()" style="display:block;margin-top:12px;text-align:center">Prefiro receber o código pelo WhatsApp</a>
+    <!-- 22/10/2026 (Luigi): código SÓ por e-mail; a opção pelo WhatsApp fica escondida (rota continua existindo). -->
+    <a class="action-link subtle" id="lnk-wa-otp" onclick="mostrarOtpWA()" style="display:none;margin-top:12px;text-align:center">Prefiro receber o código pelo WhatsApp</a>
     <div id="box-wa-otp" style="display:none;margin-top:10px">
       <label for="inp-phone">Seu WhatsApp (com DDD)</label>
       <input type="tel" id="inp-phone" placeholder="(43) 99999-9999" autocomplete="tel" inputmode="tel">
