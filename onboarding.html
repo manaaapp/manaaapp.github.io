@@ -1558,6 +1558,10 @@ function goStepV2(n) {
   document.querySelector('.step[data-step="' + n + '"]').classList.add('active');
   document.querySelectorAll('.progress-step').forEach((s,i) => s.classList.toggle('active', i < n));
   window.scrollTo({top: 0, behavior: 'smooth'});
+  // 22/10/2026: o e-mail do recibo (etapa de pagamento) nasce igual ao do cadastro; a pessoa só muda se quiser.
+  if (n === 4) {
+    try { const e1 = document.getElementById('email'), e2 = document.getElementById('pag-email-static'); if (e1 && e2 && !e2.value.trim() && e1.value.trim()) e2.value = e1.value.trim(); } catch (e) {}
+  }
   // Quando entrar no step 4, centrar carrossel no Mensal
   if (n === 4) {
     window._suppressScrollSelect = true;
