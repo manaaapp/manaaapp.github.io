@@ -20,8 +20,7 @@
   gtag('js', new Date()); gtag('config', 'G-S3Q89PDH61');
   gtag('event', 'abrir_whatsapp', { origem: 'tiktok' });
   function toque(qual) { gtag('event', 'toque_whatsapp', { origem: 'tiktok', botao: qual }); }
-  // tentativa automática pelo esquema do app (no celular abre o WhatsApp direto quando o navegador deixa); se não abrir, fica o botão
-  setTimeout(function () { try { location.href = APP; } catch (e) {} }, 400);
+  // sem tentativa automática por whatsapp:// — no Android o navegador interno troca a página por ERR_UNKNOWN_URL_SCHEME
 </script>
 <style>
   :root{--verde:#25d366;--verde2:#1da851;--ouro:#8B6914;--tinta:#2d2a26;--creme:#f6f2ec}
