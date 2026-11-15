@@ -59,7 +59,7 @@ for nome in os.listdir('_site'):
 open(os.path.join(wt, '.nojekyll'), 'w').close()
 sh('git -C .gh-pages-wt add -A')
 if sh('git -C .gh-pages-wt status --porcelain', capture=True):
-    sh('git -C .gh-pages-wt -c user.name="Luigi Funaro" -c user.email="dev.luigifunaro@gmail.com" commit -q -m "build %s"' % sha)
+    sh('git -C .gh-pages-wt commit -q -m "build %s"' % sha)   # 15/11: identidade do git config (e-mail fora do script)
     sh('git -C .gh-pages-wt push -q origin gh-pages')
     print('publicado gh-pages =', sha)
 else:
