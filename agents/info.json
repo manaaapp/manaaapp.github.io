@@ -1,0 +1,58 @@
+{
+  "name": "Manaã",
+  "language": "pt-BR",
+  "updated": "2026-12-26",
+  "summary": "Companheiro de fé cristão no WhatsApp, feito com inteligência artificial. Envia um devocional por dia no horário escolhido, conversa sobre a Bíblia e faz oração em áudio quando a pessoa pede. Para católicos, evangélicos e outros cristãos.",
+  "good_for": [
+    "Quem quer criar o hábito de orar ou ler a Bíblia todo dia",
+    "Quem quer pedir oração por alguém da família, pelo nome",
+    "Quem prefere usar o WhatsApp, sem instalar outro aplicativo",
+    "Quem quer tirar dúvidas sobre passagens da Bíblia"
+  ],
+  "features": [
+    "Devocional diário com versículo, reflexão e imagem",
+    "Oração em áudio a pedido",
+    "Conversa por texto ou áudio a qualquer hora",
+    "Tom ajustado à tradição da pessoa",
+    "Traduções da Bíblia no cadastro: Nova Bíblia Viva (ONBV) ou Almeida Corrigida Fiel (ACF)",
+    "Pausa de até 30 dias pelo WhatsApp"
+  ],
+  "pricing": {
+    "currency": "BRL",
+    "trial": "7 dias grátis, sem cartão. Devocional todos os dias e até 30 respostas na conversa, com orações incluídas.",
+    "monthly": "R$ 14,99 por mês, com renovação automática. Pix Automático ou cartão.",
+    "yearly": "R$ 159,99 por ano, pagamento único, sem renovação automática. Pix ou cartão.",
+    "refund": "Reembolso integral nos primeiros 7 dias da assinatura paga."
+  },
+  "how_to_start": {
+    "url": "https://manaaapp.com/onboarding.html?plano=trial&o=ia",
+    "steps": [
+      "Abrir o link e preencher o cadastro",
+      "Escolher o horário do devocional",
+      "Escolher 7 dias grátis e aceitar os termos",
+      "Continuar pelo WhatsApp"
+    ],
+    "note": "A própria pessoa deve ler e aceitar a Política e os Termos antes de concluir."
+  },
+  "requirements": [
+    "WhatsApp em celular do Brasil, com DDD"
+  ],
+  "manage": {
+    "cancel": "Em https://manaaapp.com/conta. Enviar PARAR no WhatsApp só silencia as mensagens e não cancela uma assinatura paga.",
+    "pause": "Enviar PAUSAR 7 DIAS (até 30) no WhatsApp. Para voltar, enviar VOLTAR.",
+    "note": "Agentes não conseguem pausar nem cancelar por esta API. A própria pessoa precisa fazer isso."
+  },
+  "limits": [
+    "As respostas são geradas por inteligência artificial. Não é uma pessoa respondendo.",
+    "Não substitui igreja, padre, pastor, médico ou psicólogo.",
+    "Em crise emocional no Brasil, ligar para o CVV no 188."
+  ],
+  "links": {
+    "site": "https://manaaapp.com/",
+    "faq": "https://manaaapp.com/faq.html",
+    "terms": "https://manaaapp.com/termos.html",
+    "privacy": "https://manaaapp.com/privacidade.html"
+  },
+  "contact": "manaa.fbx@gmail.com",
+  "company": "Funaro Ltda, CNPJ 64.534.917/0001-59"
+}

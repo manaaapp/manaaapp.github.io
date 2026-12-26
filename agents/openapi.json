@@ -1,0 +1,79 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Manaã product information",
+    "version": "1.0.0",
+    "description": "Informações públicas do Manaã: para quem serve, preço, teste grátis, limites e link para começar. Só leitura, sem login."
+  },
+  "servers": [
+    {
+      "url": "https://manaaapp.com"
+    }
+  ],
+  "paths": {
+    "/agents/info.json": {
+      "get": {
+        "operationId": "getProductInfo",
+        "summary": "O que é o Manaã, quanto custa e como começar",
+        "description": "Informações públicas do Manaã: para quem serve, preço, teste grátis, limites e link para começar. Só leitura, sem login.",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Current product information",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "language": {
+                      "type": "string"
+                    },
+                    "updated": {
+                      "type": "string"
+                    },
+                    "summary": {
+                      "type": "string"
+                    },
+                    "good_for": {
+                      "type": "array"
+                    },
+                    "features": {
+                      "type": "array"
+                    },
+                    "pricing": {
+                      "type": "object"
+                    },
+                    "how_to_start": {
+                      "type": "object"
+                    },
+                    "requirements": {
+                      "type": "array"
+                    },
+                    "manage": {
+                      "type": "object"
+                    },
+                    "limits": {
+                      "type": "array"
+                    },
+                    "links": {
+                      "type": "object"
+                    },
+                    "contact": {
+                      "type": "string"
+                    },
+                    "company": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
