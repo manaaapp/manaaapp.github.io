@@ -1,0 +1,16 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "Manaã",
+    "domain": "manaaapp.com",
+    "logo_uri": "https://manaaapp.com/assets/manaa-perfil-512.png"
+  },
+  "web": {},
+  "apis": [
+    {
+      "type": "openapi",
+      "url": "https://manaaapp.com/agents/openapi.json",
+      "description": "O que é o Manaã, companheiro de fé cristão no WhatsApp: devocional diário, oração em áudio, preço, teste grátis de 7 dias, limites e link para começar. Só leitura, sem login."
+    }
+  ]
+}
