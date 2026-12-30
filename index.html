@@ -763,8 +763,11 @@
 
 
 @media (max-width: 880px) {
-  .hero { display: flex; flex-direction: column-reverse; }
-  .hero-media { margin-bottom: 1.5rem; }
+  .hero { display: flex; flex-direction: column; gap: 1.4rem; padding-top: 5.2rem; }
+  .hero h1 { font-size: 2rem; margin-bottom: .8rem; }
+  .hero-text > p { font-size: 1.05rem; margin-bottom: 1.1rem; }
+  .hero-media > video { aspect-ratio: 4/5; object-fit: cover; object-position: 50% 62%; }
+  .hero-media { max-width: 100%; }
 }
 
 </style>
@@ -813,9 +816,9 @@
         </div>
         <div class="hero-media" id="hero-media">
             <!-- video mudo em loop; quem pede menos animacao ve so o poster -->
-            <video id="hero-video" src="/assets/video/hero-conversa.mp4" poster="/assets/video/hero-conversa.jpg"
+            <video id="hero-video" src="/assets/video/hero-cafe.mp4" poster="/assets/video/hero-cafe.jpg"
                    autoplay muted loop playsinline preload="metadata"
-                   aria-label="Mulher conversando com o Manaã no WhatsApp à noite"></video>
+                   aria-label="Mulher sorrindo ao ler a mensagem do Manaã no café da manhã"></video>
         </div>
     </section>
 
